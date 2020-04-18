@@ -9,11 +9,13 @@ Build-Depends: debhelper-compat (= 12),
                dh-exec,
                meson (>= 0.47),
                libudev-dev,
+               libgnutls28-dev | gnutls-dev,
                python3-sphinx,
                python3-yaml,
                libjs-jquery,
                libjs-underscore
-Standards-Version: 4.4.1
+Standards-Version: 4.5.0
+Rules-Requires-Root: no
 Section: libs
 Homepage: https://libcamera.org/
 Vcs-Browser: https://salsa.debian.org/multimedia-team/libcamera
@@ -47,6 +49,7 @@ Description: complex camera support library
  programming interface to the applications.
 
 Package: libcamera-tools
+Section: video
 Architecture: any
 Depends: ${shlibs:Depends},
          ${misc:Depends}
