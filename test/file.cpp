@@ -29,7 +29,8 @@ protected:
 		if (fd == -1)
 			return TestFail;
 
-		write(fd, "libcamera", 9);
+		if (write(fd, "libcamera", 9) < 0)
+			cerr << "Unable to write tmpfile" << endl;
 		close(fd);
 
 		return TestPass;
