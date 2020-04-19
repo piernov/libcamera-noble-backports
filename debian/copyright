@@ -12,6 +12,7 @@ Copyright:
  2019      Mickael Guene
  2018—2019 Niklas Söderlund
  2019      Paul Elder
+ 2018-2020 Google Inc.
 License: GPL-2+
 
 Files:
@@ -26,6 +27,12 @@ Copyright:
  2019      Mickael Guene
  2018—2019 Niklas Söderlund
  2019      Paul Elder
+ 2018-2020 Google Inc.
+License: LGPL-2.1+
+
+Files: src/gstreamer/*
+Copyright:
+ 2019-2020 Collabora Ltd.
 License: LGPL-2.1+
 
 Files:
@@ -54,6 +61,25 @@ Copyright:
  2000 VA Linux Systems, Inc., Sunnyvale, California
 License: Expat
 
+Files:
+ include/linux/drm_mode.h
+Copyright:
+ 2007 Dave Airlie <airlied@linux.ie>
+ 2007 Jakob Bornecrantz <wallbraker@gmail.com>
+ 2008 Red Hat Inc.
+ 2007-2008 Tungsten Graphics, Inc., Cedar Park, TX., USA
+ 2007-2008 Intel Corporation
+License: Expat
+
+Files: include/linux/media-bus-format.h
+ include/linux/v4l2-mediabus.h
+Copyright: 2009, Guennadi Liakhovetski <g.liakhovetski@gmx.de>
+License: GPL-2
+
+Files: include/linux/rkisp1-config.h
+Copyright: 2017, Rockchip Electronics Co., Ltd.
+License: GPL-2+
+
 Files: Documentation/theme/search.html
 Copyright:
  2007-2018 Sphinx team
@@ -79,7 +105,24 @@ License: GPL-2+
  .
  You should have received a copy of the GNU General Public
  License along with this library; if not, see https://www.gnu.org/licenses/
+Comment:
+ On Debian systems, the complete text of the GNU General Public
+ License, can be found in "/usr/share/common-licenses/GPL-2".
+
+License: GPL-2
+ This package is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public
+ License as published by the Free Software Foundation; either
+ version 2.0 of the License.
  .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public
+ License along with this library; if not, see https://www.gnu.org/licenses/
+Comment:
  On Debian systems, the complete text of the GNU General Public
  License, can be found in "/usr/share/common-licenses/GPL-2".
 
@@ -96,7 +139,7 @@ License: LGPL-2.1+
  .
  You should have received a copy of the GNU Lesser General Public
  License along with this library; if not, see https://www.gnu.org/licenses/
- .
+Comment:
  On Debian systems, the complete text of the GNU Lesser General Public
  License, can be found in "/usr/share/common-licenses/LGPL-2.1".
 
@@ -182,6 +225,6 @@ License: Apache-2.0
  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
  See the License for the specific language governing permissions and
  limitations under the License.
- .
+Comment:
  On Debian systems, the complete text of the Apache License,
  version 2.0 can be found in ‘/usr/share/common-licenses/Apache-2.0’.
