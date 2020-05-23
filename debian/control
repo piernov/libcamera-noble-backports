@@ -1,6 +1,7 @@
 Source: libcamera
 Priority: optional
-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+XSBC-Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Uploaders:
  Emmanuel Arias <emmanuelarias30@gmail.com>,
  IOhannes m zmölnig (Debian/GNU) <umlaeute@debian.org>,
@@ -13,7 +14,8 @@ Build-Depends: debhelper-compat (= 12),
                python3-sphinx,
                python3-yaml,
                libjs-jquery,
-               libjs-underscore
+               libjs-underscore,
+               libboost-dev
 Standards-Version: 4.5.0
 Rules-Requires-Root: no
 Section: libs

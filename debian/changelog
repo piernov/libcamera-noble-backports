@@ -1,3 +1,9 @@
+libcamera (0~git20200513+924778e-1ubuntu1) groovy; urgency=medium
+
+  * Build-depend on libboost-dev to fix FTBFS.
+
+ -- Logan Rosen <logan@ubuntu.com>  Sat, 23 May 2020 15:03:08 -0400
+
 libcamera (0~git20200513+924778e-1) unstable; urgency=medium
 
   * New upstream snapshot.
