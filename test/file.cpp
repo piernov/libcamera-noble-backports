@@ -13,7 +13,8 @@
 #include <sys/types.h>
 #include <unistd.h>
 
-#include "file.h"
+#include "libcamera/internal/file.h"
+
 #include "test.h"
 
 using namespace std;
@@ -29,11 +30,11 @@ protected:
 		if (fd == -1)
 			return TestFail;
 
-		if (write(fd, "libcamera", 9) < 0)
-			cerr << "Unable to write tmpfile" << endl;
+		ssize_t ret = write(fd, "libcamera", 9);
+
 		close(fd);
 
-		return TestPass;
+		return ret == 9 ? TestPass : TestFail;
 	}
 
 	int run()
