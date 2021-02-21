@@ -137,6 +137,7 @@ libcamera = shared_library('camera',
                            link_with : libcamera_link_with,
                            include_directories : includes,
                            build_rpath : '/',
+                           version: '0.1.0',
                            dependencies : libcamera_deps)
 
 libcamera_dep = declare_dependency(sources : [
