@@ -1,2 +1,3 @@
 soname.patch
 spelling.patch
+ubuntu_disable_werror.patch

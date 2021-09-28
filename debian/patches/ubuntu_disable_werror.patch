@@ -1,0 +1,12 @@
+Index: libcamera-0~git20200629+e7aa92a/meson.build
+===================================================================
+--- libcamera-0~git20200629+e7aa92a.orig/meson.build
++++ libcamera-0~git20200629+e7aa92a/meson.build
+@@ -4,7 +4,6 @@ project('libcamera', 'c', 'cpp',
+     meson_version : '>= 0.47',
+     version : '0.0.0',
+     default_options : [
+-        'werror=true',
+         'warning_level=2',
+         'cpp_std=c++14',
+     ],
