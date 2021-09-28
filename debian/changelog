@@ -1,3 +1,11 @@
+libcamera (0~git20200629+e7aa92a-9) impish; urgency=medium
+
+  * debian/patches/ubuntu_disable_werror.patch:
+    - disable werror for the package build to avoid starts failing to
+      build due to deprecation warnings on library changes (lp: #1931958)
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Tue, 28 Sep 2021 17:03:05 +0200
+
 libcamera (0~git20200629+e7aa92a-8) unstable; urgency=medium
 
   * Explicitly not install *.so.sign — or maybe we should?
