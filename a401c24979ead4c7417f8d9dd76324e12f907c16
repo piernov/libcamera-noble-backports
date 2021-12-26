@@ -1,0 +1,3 @@
+  * debian/patches/ubuntu_disable_werror.patch:
+    - disable werror for the package build to avoid starts failing to
+      build due to deprecation warnings on library changes (lp: #1931958)
