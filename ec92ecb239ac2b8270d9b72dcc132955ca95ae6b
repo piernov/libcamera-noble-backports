@@ -1,0 +1,3 @@
+  * Allow actual pkg-config to be used as, well, pkg-config.
+  * Add libcamera0.symbols, probably not very useful right now.
+  * Install more files for libcamera0.
