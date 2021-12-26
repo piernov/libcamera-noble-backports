@@ -1,0 +1,4 @@
+  * Update d/copyright
+    * Add GPL-2 license
+    * Use "Comment" for note about where to find licenses on "Debian systems"
+    * Regenerate d/copyright_hints
