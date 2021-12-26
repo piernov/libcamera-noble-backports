@@ -1,0 +1,5 @@
+  [ Andrej Shadura ]
+  * Add upstream metadata.
+  [ Dorota Czaplejewicz ]
+  * Remove soname patch as the upstream already sets it.
+  * Add missing Python build dependencies.
