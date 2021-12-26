@@ -1,0 +1,16 @@
+  * New upstream version 0~git20200417+35269f0
+    * Refresh patches
+  * B-D un gnutls-dev
+  * Add patch take return value of write() into account
+  * Add patch to fix spelling errors
+  * Enable hardening
+  * Move "libcamera-tools" into section "video" (Closes: 956720)
+  * Make build reproducible.
+    Thanks to Chris Lamb <lamby@debian.org> (Closes: #956304)
+  * Declare that building this package does not require 'root' powers.
+  * Update d/copyright
+    * Rearrange d/copyright paragraphs
+    * Add 'licensecheck' target
+    * Generate d/copyright_hints
+    * Add myself to copyright holders
+  * Bump standards version to 4.5.0
