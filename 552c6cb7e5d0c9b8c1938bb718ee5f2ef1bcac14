@@ -1,0 +1,4 @@
+  * New upstream snapshot (Closes: #962274).
+  * Update patches.
+  * Update debian/copyright.
+  * Update build dependencies enabling qcam to be built (Closes: #959853).
