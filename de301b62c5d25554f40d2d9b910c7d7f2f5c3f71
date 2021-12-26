@@ -1,0 +1,5 @@
+  * Stop shipping this symbols file, the symbols change all the time
+    depending on the architecture and the compiler version.
+  * Fix the symbol file syntax.
+  * Add wildcards for std::* and boost::* to the symbols file.
+  * Install ipa_proxy_linux into a multiarch directory.
