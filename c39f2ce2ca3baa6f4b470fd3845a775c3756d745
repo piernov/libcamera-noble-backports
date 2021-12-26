@@ -1,0 +1,1 @@
+  * Depend on a pkg-config implementation (Really closes: #959853).
