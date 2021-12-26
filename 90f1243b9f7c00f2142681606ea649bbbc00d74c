@@ -1,0 +1,13 @@
+  * Explicitly not install *.so.sign — or maybe we should?
+  * Support nodoc build profile.
+  * Add the missing doxygen dependency.
+  * Add openssl as an explicit dependency.
+  [ You-Sheng Yang ]
+  * debian: build with v4l2.
+  * debian: build gstlibcamera.
+  * debian: move documentation into libcamera-doc.
+  * debian: lintian: fix embedded-javascript-library.
+  * lintian: override repeated-path-segment warnings.
+  * debian: fix spelling error.
+  [ IOhannes m zmölnig (Debian/GNU) ]
+  * Bump dh-compat to 13.
