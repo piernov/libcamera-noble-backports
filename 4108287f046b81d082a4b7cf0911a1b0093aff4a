@@ -1,0 +1,2 @@
+  [ Christopher Obbard ]
+  * Don't treat compilation warnings as errors (Closes: #1012786).
