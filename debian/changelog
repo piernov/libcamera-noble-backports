@@ -1,3 +1,9 @@
+libcamera (0~git20211108+1b30992b623e-4ubuntu1) kinetic; urgency=medium
+
+  * Fix FTBFS on ppc64el with GCC (LP: #1992331)
+
+ -- Olivier Gayot <olivier.gayot@canonical.com>  Mon, 10 Oct 2022 08:23:29 +0000
+
 libcamera (0~git20211108+1b30992b623e-4) unstable; urgency=medium
 
   [ Christopher Obbard ]
