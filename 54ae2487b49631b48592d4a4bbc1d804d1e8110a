@@ -1,0 +1,1 @@
+  * Fix FTBFS on ppc64el with GCC (LP: #1992331)
