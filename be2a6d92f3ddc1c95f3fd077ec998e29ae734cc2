@@ -1,0 +1,3 @@
+  * Team upload.
+  [ Olivier Gayot ]
+  * Add patch that fixes FTBFS on ppc64el + GCC (Closes: #1021544, LP: #1992331)
