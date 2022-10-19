@@ -1,0 +1,8 @@
+  * New upstream release.
+  * Update debian/copyright.
+  * Update the patch.
+  * Update debian/watch.
+  * Rename the doc directory manually instead of using dh-exec, drop
+    dh-exec build dependency.
+  * Bring back and refresh the symbols file.
+  * Disable verbose build logs by default.
