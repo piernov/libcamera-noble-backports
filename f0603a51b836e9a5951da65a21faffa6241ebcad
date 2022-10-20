@@ -1,0 +1,4 @@
+  * Use wildcards and arch-specific symbols.
+  * Fix the syntax of the symbols file.
+  * Add the missing build dependency on libyaml-dev.
+  * Bump meson dependency.
