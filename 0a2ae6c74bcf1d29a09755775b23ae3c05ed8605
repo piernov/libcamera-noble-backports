@@ -1,0 +1,3 @@
+  * Mark liblttng-ust-dev and libudev-dev as linux-only, add more optional
+    dependencies.
+  * Don’t install documentation with libcamera0 (Closes: #1022572).
