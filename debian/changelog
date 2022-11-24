@@ -1,3 +1,22 @@
+libcamera (0.0.1-4ubuntu1) lunar; urgency=medium
+
+  * debian/copyright:
+    - update to not list files which aren't part of the current source
+  * debian/libcamera0.lintian-overrides,
+    debian/libcamera-dev.lintian-overrides:
+    - silent some lintian warnings about non issues
+  * debian/patches/ignore_buggy_tests.patch:
+    - ignore some buggy tests for now, those errors are specific to the
+      build environment and not real issues
+  * debian/rules:
+    - don't fail the build for now due to symbols mismatches, c++ makes
+      those unreliable
+    - enable build tests
+  * debian/tests/control:
+    - use the upstream tests as autopkgtests
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Thu, 24 Nov 2022 16:48:29 +0100
+
 libcamera (0.0.1-4) unstable; urgency=medium
 
   * Mark liblttng-ust-dev and libudev-dev as linux-only, add more optional
