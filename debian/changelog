@@ -1,3 +1,9 @@
+libcamera (0.0.1-4ubuntu2) lunar; urgency=medium
+
+  * debian/patches/ignore_buggy_tests.patch: ignore one extra test for ppc
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Fri, 25 Nov 2022 14:44:31 +0100
+
 libcamera (0.0.1-4ubuntu1) lunar; urgency=medium
 
   * debian/copyright:
