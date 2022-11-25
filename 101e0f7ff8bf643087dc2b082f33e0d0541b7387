@@ -1,0 +1,1 @@
+  * debian/patches/ignore_buggy_tests.patch: ignore one extra test for ppc
