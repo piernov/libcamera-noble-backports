@@ -1,3 +1,9 @@
+libcamera (0.0.1-4ubuntu3) lunar; urgency=medium
+
+  * debian/control: don't use liblttng-ust-dev on i386
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Mon, 28 Nov 2022 17:01:32 +0100
+
 libcamera (0.0.1-4ubuntu2) lunar; urgency=medium
 
   * debian/patches/ignore_buggy_tests.patch: ignore one extra test for ppc
