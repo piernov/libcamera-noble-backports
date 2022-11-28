@@ -1,0 +1,1 @@
+  * debian/control: don't use liblttng-ust-dev on i386
