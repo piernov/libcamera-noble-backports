@@ -1,3 +1,19 @@
+libcamera (0.0.2-1ubuntu1) lunar; urgency=medium
+
+  * Resynchronize on Debian, remaining changes
+  * debian/control: don't use liblttng-ust-dev on i386
+  * debian/patches/ignore_buggy_tests.patch:
+    - ignore some buggy tests for now, those errors are specific to the
+      build environment and not real issues
+  * debian/rules:
+    - don't fail the build for now due to symbols mismatches, c++ makes
+      those unreliable
+    - don't success the build on tests errors
+  * debian/tests/control:
+    - use the upstream tests as autopkgtests
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Fri, 09 Dec 2022 16:39:58 +0100
+
 libcamera (0.0.2-1) unstable; urgency=medium
 
   * Team upload.

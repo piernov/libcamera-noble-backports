@@ -1,1 +1,2 @@
 ppc64el-fix-ftbfs-gcc.patch
+ignore_buggy_tests.patch
