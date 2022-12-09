@@ -1,0 +1,14 @@
+  * Team upload.
+  [ Dylan Aïssi ]
+  * New upstream version 0.0.2
+  * Update symbols file
+  * Update lintian-overrides
+  * Standards-Version: 4.6.1 (no changes needed)
+  * Update debian/copyright
+  * Ignore failures in dh_auto_test for now
+  [ Sebastien Bacher ]
+  * Improve lintian-overrides (Closes: #1024803)
+  * Refresh debian/copyright
+  * debian/rules: enable the upstream tests as part of the build
+  [ Debian Janitor ]
+  * Remove constraints unnecessary since buster (oldstable)
