@@ -1,0 +1,4 @@
+  * Add doxygen-latex in Build-Deps
+  * Add libgstreamer1.0-dev in Build-Deps
+  * Drop libboost-dev from Build-Deps, not needed anymore
+  * libcamera0.0.3: add libcamera-ipa in Suggests
