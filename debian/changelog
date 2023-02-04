@@ -1,3 +1,9 @@
+libcamera (0.0.2-1ubuntu2) lunar; urgency=medium
+
+  * Rebuild against latest tiff
+
+ -- Jeremy Bicha <jbicha@ubuntu.com>  Sat, 04 Feb 2023 07:27:40 -0500
+
 libcamera (0.0.2-1ubuntu1) lunar; urgency=medium
 
   * Resynchronize on Debian, remaining changes
