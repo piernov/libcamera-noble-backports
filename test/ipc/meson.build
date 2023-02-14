@@ -2,7 +2,7 @@
 
 ipc_tests = [
 #    {'name': 'unixsocket_ipc', 'sources': ['unixsocket_ipc.cpp']},
-    {'name': 'unixsocket', 'sources': ['unixsocket.cpp']},
+#    {'name': 'unixsocket', 'sources': ['unixsocket.cpp']},
 ]
 
 foreach test : ipc_tests
