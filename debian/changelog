@@ -1,3 +1,13 @@
+libcamera (0.0.4-2ubuntu1) lunar; urgency=medium
+
+  * Resynchronize on Debian, remaining changes
+  * debian/control: 
+    - don't use liblttng-ust-dev on i386
+  * debian/tests/control:
+    - use the upstream tests as autopkgtests
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Fri, 17 Feb 2023 12:31:35 +0100
+
 libcamera (0.0.4-2) experimental; urgency=medium
 
   * Skip more tests
