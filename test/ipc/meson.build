@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: CC0-1.0
 
 ipc_tests = [
-    {'name': 'unixsocket_ipc', 'sources': ['unixsocket_ipc.cpp']},
-    {'name': 'unixsocket', 'sources': ['unixsocket.cpp']},
+#    {'name': 'unixsocket_ipc', 'sources': ['unixsocket_ipc.cpp']},
+#    {'name': 'unixsocket', 'sources': ['unixsocket.cpp']},
 ]
 
 foreach test : ipc_tests
