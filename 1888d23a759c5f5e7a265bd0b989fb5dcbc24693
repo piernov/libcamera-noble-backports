@@ -1,0 +1,6 @@
+  * Use the DEB_HOST_GNU_TYPE for the build directory.
+  [ Dylan Aïssi ]
+  * Add superficial tests.
+  * Add allow-stderr for tests.
+  [ George Kiagiadakis ]
+  * Add rule to re-sign the IPA modules after dh_strip.
