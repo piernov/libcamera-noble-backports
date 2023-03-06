@@ -1,0 +1,4 @@
+  [ George Kiagiadakis ]
+  * Add rule to re-sign the IPA modules after dh_strip
+  [ Andrej Shadura ]
+  * Use the DEB_HOST_GNU_TYPE for the build directory
