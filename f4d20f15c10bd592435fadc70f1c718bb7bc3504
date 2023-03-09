@@ -1,0 +1,1 @@
+  * Fix static order init problems when building under LTO (LP: #2009824)
