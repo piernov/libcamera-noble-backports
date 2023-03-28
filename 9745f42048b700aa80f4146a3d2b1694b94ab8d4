@@ -1,0 +1,6 @@
+  * Resynchronize on Debian (LP: #2012745), remaining changes:
+    - debian/control: 
+      + don't use liblttng-ust-dev on i386
+    - debian/tests/control:
+      + use the upstream tests as autopkgtests
+    - Fix static order init problems when building under LTO (LP: #2009824)
