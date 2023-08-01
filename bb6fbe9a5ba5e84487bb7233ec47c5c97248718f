@@ -1,0 +1,3 @@
+  * Cherry-pick upstream patch fixing build with sphinx 7 (Closes: #1042634)
+  * Disable again doxygen-latex in Build-Deps for sh4 to help apt choose
+     the alternative.
