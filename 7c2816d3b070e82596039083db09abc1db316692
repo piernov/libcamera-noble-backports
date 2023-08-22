@@ -1,0 +1,5 @@
+  * Resynchronize on Debian, remaining changes
+    - debian/control: 
+      + don't use liblttng-ust-dev on i386
+    - debian/tests/control:
+      + use the upstream tests as autopkgtests
