@@ -1,0 +1,8 @@
+  * New upstream version 0.2.0
+  * Bump SONAME to libcamera0.2
+  * Don't move doc during dh_install if the nodoc profile is set
+     (Closes: #1051195)
+  * Drop patch included in upstream release
+  * Mark python3-libcamera as Multi-Arch: same
+  * Update debian/copyright
+  * Add libdrm-dev in Build-Deps, it was already pulled by dependencies
