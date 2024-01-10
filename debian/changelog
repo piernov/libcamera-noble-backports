@@ -1,3 +1,16 @@
+libcamera (0.2.0-1) experimental; urgency=medium
+
+  * New upstream version 0.2.0
+  * Bump SONAME to libcamera0.2
+  * Don't move doc during dh_install if the nodoc profile is set
+     (Closes: #1051195)
+  * Drop patch included in upstream release
+  * Mark python3-libcamera as Multi-Arch: same
+  * Update debian/copyright
+  * Add libdrm-dev in Build-Deps, it was already pulled by dependencies
+
+ -- Dylan Aïssi <daissi@debian.org>  Wed, 10 Jan 2024 10:41:31 +0100
+
 libcamera (0.1.0-3) unstable; urgency=medium
 
   * Cherry-pick upstream patch fixing build with sphinx 7 (Closes: #1042634)
