@@ -1,3 +1,13 @@
+libcamera (0.2.0-1ubuntu1) noble; urgency=medium
+
+  * Sync with Debian. Remaining changes:
+    - debian/control: 
+      + don't use liblttng-ust-dev on i386
+    - debian/tests/control:
+      + use the upstream tests as autopkgtests
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Wed, 17 Jan 2024 16:27:50 -0500
+
 libcamera (0.2.0-1) experimental; urgency=medium
 
   * New upstream version 0.2.0
@@ -10,6 +20,16 @@ libcamera (0.2.0-1) experimental; urgency=medium
   * Add libdrm-dev in Build-Deps, it was already pulled by dependencies
 
  -- Dylan Aïssi <daissi@debian.org>  Wed, 10 Jan 2024 10:41:31 +0100
+
+libcamera (0.1.0-3ubuntu1) mantic; urgency=medium
+
+  * Resynchronize on Debian, remaining changes
+    - debian/control: 
+      + don't use liblttng-ust-dev on i386
+    - debian/tests/control:
+      + use the upstream tests as autopkgtests
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Tue, 22 Aug 2023 12:05:16 +0200
 
 libcamera (0.1.0-3) unstable; urgency=medium
 
