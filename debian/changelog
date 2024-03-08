@@ -1,3 +1,9 @@
+libcamera (0.2.0-1ubuntu2) noble; urgency=medium
+
+  * No-change rebuild against libglib2.0-0t64
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 08 Mar 2024 05:19:30 +0000
+
 libcamera (0.2.0-1ubuntu1) noble; urgency=medium
 
   * Sync with Debian. Remaining changes:
