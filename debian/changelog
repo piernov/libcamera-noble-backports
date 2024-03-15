@@ -1,3 +1,9 @@
+libcamera (0.2.0-3fakesync1build1) noble; urgency=medium
+
+  * No-change rebuild against libqt5core5t64
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 15 Mar 2024 05:34:07 +0000
+
 libcamera (0.2.0-3fakesync1) noble-proposed; urgency=medium
 
   * Fake sync due to mismatching orig tarball.
