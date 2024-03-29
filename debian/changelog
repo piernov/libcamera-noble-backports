@@ -1,3 +1,9 @@
+libcamera (0.2.0-3fakesync1build4) noble; urgency=medium
+
+  * No-change rebuild against libevent-2.1-7t64
+
+ -- Simon Chopin <schopin@ubuntu.com>  Fri, 29 Mar 2024 17:22:09 +0100
+
 libcamera (0.2.0-3fakesync1build3) noble; urgency=medium
 
   * No-change rebuild against ust t64.
