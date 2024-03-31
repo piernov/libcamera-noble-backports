@@ -1,3 +1,9 @@
+libcamera (0.2.0-3fakesync1build5) noble; urgency=medium
+
+  * No-change rebuild for CVE-2024-3094
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Sun, 31 Mar 2024 01:40:35 +0000
+
 libcamera (0.2.0-3fakesync1build4) noble; urgency=medium
 
   * No-change rebuild against libevent-2.1-7t64
