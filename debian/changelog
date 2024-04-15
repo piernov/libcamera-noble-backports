@@ -1,3 +1,9 @@
+libcamera (0.2.0-3fakesync1build6) noble; urgency=medium
+
+  * Rebuild against new liblttng-ust1t64.
+
+ -- Gianfranco Costamagna <locutusofborg@debian.org>  Mon, 15 Apr 2024 10:24:29 +0200
+
 libcamera (0.2.0-3fakesync1build5) noble; urgency=medium
 
   * No-change rebuild for CVE-2024-3094
