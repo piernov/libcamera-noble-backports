@@ -1,0 +1,9 @@
+  * New upstream version 0.3.0
+  * Bump SONAME to libcamera0.3
+  * Set architecture to linux-any
+  * Promote libcamera-ipa in Recommends of libcamera0.3 and ensure the
+      binary version matches
+  * Update debian/watch to use upstream recommended tarball
+  * Standards-Version: 4.7.0 (no changes needed)
+  * Drop obsolete pkg-config from Build-Deps
+  * Refresh patches
