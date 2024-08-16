@@ -1,0 +1,6 @@
+  [ Dylan Aïssi ]
+  * Refer to the i386 FTBFS bug
+  [ Jeremy Bícha ]
+  * Don't require qt6 on i386
+  [ Joel Stanley ]
+  * Enable simple pipeline on all arches
