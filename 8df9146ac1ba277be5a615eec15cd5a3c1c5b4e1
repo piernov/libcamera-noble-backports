@@ -1,0 +1,2 @@
+  [ Helmut Grohne ]
+  * Move documentation Build-Depends to Build-Depends-Indep. (Closes: #1083173)
