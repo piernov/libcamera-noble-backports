@@ -1,3 +1,10 @@
+libcamera (0.3.2-2) unstable; urgency=medium
+
+  [ Helmut Grohne ]
+  * Move documentation Build-Depends to Build-Depends-Indep. (Closes: #1083173)
+
+ -- Dylan Aïssi <daissi@debian.org>  Mon, 21 Oct 2024 14:19:51 +0200
+
 libcamera (0.3.2-1) unstable; urgency=medium
 
   * New upstream version 0.3.2
