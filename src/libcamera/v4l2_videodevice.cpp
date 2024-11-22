@@ -1570,7 +1570,7 @@ int V4L2VideoDevice::releaseBuffers()
 }
 
 /**
- * \brief Queue a buffer to the video device
+ * \brief Queue a buffer to the video device if possible
  * \param[in] buffer The buffer to be queued
  *
  * For capture video devices the \a buffer will be filled with data by the
@@ -1583,6 +1583,7 @@ int V4L2VideoDevice::releaseBuffers()
  *
  * Note that queueBuffer() will fail if the device is in the process of being
  * stopped from a streaming state through streamOff().
+ *
  *
  * \return 0 on success or a negative error code otherwise
  */
