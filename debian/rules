@@ -22,6 +22,8 @@ endif
 	dh $@
 
 override_dh_auto_configure:
+	mkdir -p subprojects/libpisp
+	tar -xf debian/vendor/libpisp-1.0.7.tar.xz --strip-components=1 -C subprojects/libpisp
 	dh_auto_configure -- \
 		--libexecdir=lib/${DEB_HOST_MULTIARCH} \
 		-Dgstreamer=enabled \
