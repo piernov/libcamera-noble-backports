@@ -1,5 +1,6 @@
 Source: libcamera
-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+XSBC-Original-Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Uploaders: Emmanuel Arias <emmanuelarias30@gmail.com>,
            IOhannes m zmölnig (Debian/GNU) <umlaeute@debian.org>,
            Andrej Shadura <andrewsh@debian.org>,
@@ -29,7 +30,8 @@ Build-Depends: debhelper-compat (= 13),
                python3-ply,
                python3-pybind11 <!pkg.libcamera.nopython>,
                python3-yaml,
-               qt6-base-dev [!i386] <!pkg.libcamera.noqt>
+               qt6-base-dev [!i386] <!pkg.libcamera.noqt>,
+               nlohmann-json3-dev [!i386]
 Build-Depends-Indep: doxygen <!nodoc>,
                      doxygen-latex [!sh4] <!nodoc> | texlive-latex-extra <!nodoc>,
                      graphviz <!nodoc>,
