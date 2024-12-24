@@ -1,0 +1,11 @@
+  * Add pisp driver for cameras on Raspberry Pi 5
+    - d/p/add_pisp_rpi5.patch: This patch adds the new pisp driver used
+      by camera modules on the Raspberry Pi 5 (they used unicam till Rpi4)
+      and other changes required by it. IT only supports IMX219 sensor for
+      now, but support for all sensors on RPi4 can be added trivially.
+    - d/p/series: add new patch to series
+    - d/vendor: add libpisp source archive
+    - d/rules: Add custom rules to uncompress libpisp as a subproject
+    - d/control: add nlohmann-json-dev as dependency for libpisp
+    - d/s/include-binaries: include libpisp source tarball
+    - d/libcamera-dev.install: include libpisp installation
