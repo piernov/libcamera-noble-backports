@@ -22,6 +22,7 @@ Build-Depends: debhelper-compat (= 13),
                libtiff-dev,
                libudev-dev [linux-any],
                libyaml-dev,
+               libyuv-dev,
                meson (>= 0.63),
                openssl,
                pkgconf,
@@ -31,7 +32,7 @@ Build-Depends: debhelper-compat (= 13),
                python3-yaml,
                qt6-base-dev [!i386] <!pkg.libcamera.noqt>
 Build-Depends-Indep: doxygen <!nodoc>,
-                     doxygen-latex [!sh4] <!nodoc> | texlive-latex-extra <!nodoc>,
+                     doxygen-latex <!nodoc>,
                      graphviz <!nodoc>,
                      libjs-jquery <!nodoc>,
                      libjs-sphinxdoc <!nodoc>,
@@ -46,7 +47,7 @@ Rules-Requires-Root: no
 Package: libcamera-dev
 Architecture: linux-any
 Section: libdevel
-Depends: libcamera0.3 (= ${binary:Version}),
+Depends: libcamera0.4 (= ${binary:Version}),
          ${misc:Depends},
          ${shlibs:Depends}
 Description: complex camera support library (development files)
@@ -74,7 +75,7 @@ Description: complex camera support library (documentation)
  This package contains the documentation developing with libcamera.
 Build-Profiles: <!nodoc>
 
-Package: libcamera0.3
+Package: libcamera0.4
 Architecture: linux-any
 Multi-Arch: same
 Depends: ${misc:Depends},
