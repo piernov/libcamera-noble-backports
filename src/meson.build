@@ -31,6 +31,9 @@ endif
 # Fallback to a subproject if libyuv isn't found, as it's typically not provided
 # by distributions.
 libyuv_dep = dependency('libyuv', required : false)
+if not libyuv_dep.found()
+    libyuv_dep = cc.find_library('yuv', required: false)
+endif
 
 if (pipelines.contains('virtual') or get_option('android').allowed()) and \
    not libyuv_dep.found()
