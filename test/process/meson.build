@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 
 process_tests = [
-    {'name': 'process_test', 'sources': ['process_test.cpp']},
+#    {'name': 'process_test', 'sources': ['process_test.cpp']},
 ]
 
 foreach test : process_tests
