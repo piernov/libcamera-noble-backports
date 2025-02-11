@@ -1,3 +1,14 @@
+libcamera (0.4.0-5ubuntu1) plucky; urgency=medium
+
+  * Add pisp driver for cameras on Raspberry Pi 5 (LP: #2038669)
+    - d/p/add_pisp_rpi5.patch: This patch adds the new PiSP driver used
+      by camera modules on the Raspberry Pi 5 (they used unicam till Rpi4)
+      and other changes required by it.
+    - d/control: Add libpisp-dev as a dependency (required by the PiSP
+      driver)
+
+ -- Pragyansh Chaturvedi <pragyansh.chaturvedi@canonical.com>  Tue, 11 Feb 2025 23:16:01 +0530
+
 libcamera (0.4.0-5) unstable; urgency=medium
 
   * Cherry-pick upstream patches demoting error messages (Closes: #1091966)
