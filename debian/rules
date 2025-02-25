@@ -23,7 +23,7 @@ endif
 
 override_dh_auto_configure:
 	dh_auto_configure -- \
-		--libexecdir=lib/${DEB_HOST_MULTIARCH} \
+               --libexecdir=libexec/${DEB_HOST_MULTIARCH} \
 		-Dgstreamer=enabled \
 		-Dlibunwind=disabled \
 		-Dpycamera=enabled \
@@ -60,6 +60,9 @@ override_dh_strip:
 	  echo "Verifying signature of $${IPA_MOD}"; \
 	  ./obj-${DEB_HOST_GNU_TYPE}/src/apps/ipa-verify/ipa_verify $${IPA_MOD}; \
 	done
+
+execute_after_dh_fixperms:
+	find debian/ -name 'v4l2-compat.so' -exec chmod -x '{}' \;
 
 .PHONY: licensecheck
 licensecheck:
