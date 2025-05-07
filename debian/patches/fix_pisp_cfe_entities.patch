@@ -1,0 +1,104 @@
+Author: Pragyansh Chaturvedi <r41k0u@ubuntu.com>
+Forwarded: not-needed
+Bug-Ubuntu: https://bugs.launchpad.net/ubuntu/+source/libcamera/+bug/2110144
+Last-Update: 2025-05-07
+Description: Fix PiSP CFE entity match patterns
+ libcamera0.5 includes the PiSP drivers for Raspberry Pi. But
+ while registering the cameras, it is using different match
+ strings for CFE entities than what are present in Raspberry Pi's
+ fork of libcamera and the current device-tree overlays. This leads
+ to camera sensors not being detected on Raspberry Pi 5, which
+ used to work in libcamera0.4.
+ .
+ This indicates an upcoming change in these device-tree overlays,
+ as Raspberry Pi themselves upstreamed these changes to libcamera.
+ So this patch allows both the old and current match strings for
+ searching for CFE devices. This delta can be removed once our kernel
+ catches up and introduces the new strings.
+
+---
+--- a/include/libcamera/internal/device_enumerator.h	2025-05-08 11:37:23.441823056 +0530
++++ b/include/libcamera/internal/device_enumerator.h	2025-05-08 11:37:23.437823020 +0530
+@@ -26,6 +26,8 @@
+ 
+ 	bool match(const MediaDevice *device) const;
+ 
++	void clear();
++
+ private:
+ 	std::string driver_;
+ 	std::vector<std::string> entities_;
+--- a/src/libcamera/device_enumerator.cpp	2025-05-08 11:37:23.441823056 +0530
++++ b/src/libcamera/device_enumerator.cpp	2025-05-08 11:37:23.437823020 +0530
+@@ -120,6 +120,14 @@
+ }
+ 
+ /**
++ * \brief Clear the entities search pattern vector
++ */
++void DeviceMatch::clear()
++{
++	entities_.clear();
++}
++
++/**
+  * \class DeviceEnumerator
+  * \brief Enumerate, store and search media devices
+  *
+--- a/src/libcamera/pipeline/rpi/pisp/pisp.cpp	2025-05-08 11:37:23.441823056 +0530
++++ b/src/libcamera/pipeline/rpi/pisp/pisp.cpp	2025-05-08 11:37:23.437823020 +0530
+@@ -887,7 +887,17 @@
+ 		MediaDevice *cfeDevice = acquireMediaDevice(enumerator, cfe);
+ 
+ 		if (!cfeDevice) {
+-			LOG(RPI, Debug) << "Unable to acquire a CFE instance";
++			LOG(RPI, Debug) << "Trying old entity search patterns for CFE instance";
++		}
++
++		cfe.clear();
++		cfe.add("rp1-cfe-fe_image0");
++		cfe.add("rp1-cfe-fe_stats");
++		cfe.add("rp1-cfe-fe_config");
++		cfeDevice = acquireMediaDevice(enumerator, cfe);
++
++		if (!cfeDevice) {
++			LOG(RPI, Debug) << "Unable to acquire CFE instance";
+ 			break;
+ 		}
+ 
+@@ -1071,9 +1081,26 @@
+ 	int ret;
+ 
+ 	MediaEntity *cfeImage = cfe->getEntityByName("rp1-cfe-fe-image0");
++	if (!cfeImage)
++	{
++		cfeImage = cfe->getEntityByName("rp1-cfe-fe_image0");
++	}
+ 	MediaEntity *cfeEmbedded = cfe->getEntityByName("rp1-cfe-csi2-ch1");
++	if (!cfeEmbedded)
++	{
++		cfeEmbedded = cfe->getEntityByName("rp1-cfe-embedded");
++	}
+ 	MediaEntity *cfeStats = cfe->getEntityByName("rp1-cfe-fe-stats");
++	if (!cfeStats)
++	{
++		cfeStats = cfe->getEntityByName("rp1-cfe-fe_stats");
++	}
+ 	MediaEntity *cfeConfig = cfe->getEntityByName("rp1-cfe-fe-config");
++	if (!cfeConfig)
++	{
++		cfeConfig = cfe->getEntityByName("rp1-cfe-fe_config");
++	}
++
+ 	MediaEntity *ispInput = isp->getEntityByName("pispbe-input");
+ 	MediaEntity *IpaPrepare = isp->getEntityByName("pispbe-config");
+ 	MediaEntity *ispOutput0 = isp->getEntityByName("pispbe-output0");
+@@ -2186,7 +2213,7 @@
+ 	const MediaEntity *fe = feSubdev_->entity();
+ 
+ 	for (MediaLink *link : csi2->pads()[csiVideoSourcePad]->links()) {
+-		if (link->sink()->entity()->name() == "rp1-cfe-csi2-ch0")
++		if (link->sink()->entity()->name() == "rp1-cfe-csi2-ch0" || link->sink()->entity()->name() == "rp1-cfe-csi2_ch0")
+ 			link->setEnabled(false);
+ 		else if (link->sink()->entity()->name() == "pisp-fe")
+ 			link->setEnabled(true);
