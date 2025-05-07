@@ -1,3 +1,5 @@
 ppc64el-fix-ftbfs-gcc.patch
 skip_failing_tests.patch
 Disable_libunwind_integration.patch
+add_syncmode_and_tensors.patch
+fix_pisp_cfe_entities.patch
