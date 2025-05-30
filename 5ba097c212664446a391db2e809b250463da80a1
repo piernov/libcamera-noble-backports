@@ -1,0 +1,7 @@
+  * d/p/fix_pisp_cfe_entities.patch: Allow both old and new CFE
+    entity match strings so camera modules can be detected on
+    Raspberry Pi 5 using libcamera0.5 (LP: #2110144) 
+  * d/p/add_syncmode_and_tensors.patch: Add SyncMode controls
+    and CNN Tensors to enable rpicam-apps (LP: #2109901)
+    - This patch adds the SyncMode IPA controls and the IMX500 tesnors
+      and camera data required for rpicam-apps on the Raspberry Pi.
