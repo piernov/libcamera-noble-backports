@@ -1,0 +1,4 @@
+  * New upstream version 0.5.1
+  * Refresh patches
+  * Install IPA modules in usr/lib/*/libcamera/ipa
+  * Adjust VCS field in d/control for experimental
