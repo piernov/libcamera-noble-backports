@@ -1,3 +1,11 @@
+libcamera (0.5.0-1ubuntu3) questing; urgency=medium
+
+  * No change rebuild with the newer libpisp, it seems the library soname
+    changed without a soname bump but since libcamera is the only rdepends
+    and the package is new in Debian let's keep things simple.
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Tue, 17 Jun 2025 09:24:31 +0200
+
 libcamera (0.5.0-1ubuntu2) questing; urgency=medium
 
   * d/p/fix_pisp_cfe_entities.patch: Allow both old and new CFE
