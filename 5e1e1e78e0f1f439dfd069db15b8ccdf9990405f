@@ -1,0 +1,3 @@
+  * No change rebuild with the newer libpisp, it seems the library soname
+    changed without a soname bump but since libcamera is the only rdepends
+    and the package is new in Debian let's keep things simple.
