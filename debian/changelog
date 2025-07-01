@@ -1,3 +1,9 @@
+libcamera (0.5.0-1ubuntu4) questing; urgency=medium
+
+  * Rebuild against libpisp
+
+ -- Pragyansh Chaturvedi <pragyansh.chaturvedi@canonical.com>  Tue, 01 Jul 2025 14:55:02 -0400
+
 libcamera (0.5.0-1ubuntu3) questing; urgency=medium
 
   * No change rebuild with the newer libpisp, it seems the library soname
