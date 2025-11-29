@@ -45,7 +45,7 @@ option('lc-compliance',
 option('libunwind',
         type : 'feature',
         value : 'auto',
-        description : 'Enable libunwind provide backtraces to help debugging')
+        description : 'Enable libunwind integration for backtrace generation')
 
 option('pipelines',
         type : 'array',
