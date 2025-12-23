@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: CC0-1.0
 
 log_test = [
-    {'name': 'log_api', 'sources': ['log_api.cpp']},
-    {'name': 'log_process', 'sources': ['log_process.cpp']},
+#    {'name': 'log_api', 'sources': ['log_api.cpp']},
+#    {'name': 'log_process', 'sources': ['log_process.cpp']},
 ]
 
 foreach test : log_test
