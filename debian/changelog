@@ -1,3 +1,9 @@
+libcamera (0.5.0-1ubuntu5) resolute; urgency=medium
+
+  * No-change rebuild with Python 3.14 as default
+
+ -- Graham Inggs <ginggs@ubuntu.com>  Sun, 25 Jan 2026 16:24:54 +0000
+
 libcamera (0.5.0-1ubuntu4) questing; urgency=medium
 
   * Rebuild against libpisp
