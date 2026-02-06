@@ -1,0 +1,14 @@
+  [ Dylan Aïssi ]
+  * New upstream version 0.7.0
+  * Bump SONAME to libcamera0.7
+  * Add libtensorflow-lite-dev in Build-Depends for arm64 armhf,
+    this is required to enable the Raspberry Pi Neural Network AWB algorithm.
+  * Add patch fixing detection of system tensorflow-lite.
+  * Remove ppc64el-fix-ftbfs-gcc.patch, no longer required.
+    The build was successful on ppc64el via debusine without this patch.
+  * Remove redundant:
+      - Rules-Requires-Root: no
+      - Priority: optional
+  * Bump Standards-Version to 4.7.3
+  [ David Heidelberg ]
+  * salsa-ci: fix ARM64 builds
