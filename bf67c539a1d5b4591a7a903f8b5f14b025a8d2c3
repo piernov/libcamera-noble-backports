@@ -1,0 +1,3 @@
+  * debian/control:
+    - build without libtensorflow-lite-dev on arm for now since that
+      library is in Ubuntu universe.
