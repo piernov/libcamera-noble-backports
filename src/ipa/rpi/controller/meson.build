@@ -33,6 +33,9 @@ rpi_ipa_controller_deps = [
 ]
 
 tflite_dep = dependency('tensorflow-lite', required : get_option('rpi-awb-nn'))
+if not tflite_dep.found()
+    tflite_dep = cc.find_library('tensorflow-lite', required: get_option('rpi-awb-nn'))
+endif
 
 if tflite_dep.found()
     rpi_ipa_controller_sources += files([
