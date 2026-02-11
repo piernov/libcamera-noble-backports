@@ -1,3 +1,11 @@
+libcamera (0.7.0-1ubuntu1) resolute; urgency=medium
+
+  * debian/control:
+    - build without libtensorflow-lite-dev on arm for now since that
+      library is in Ubuntu universe.
+
+ -- Sebastien Bacher <seb128@ubuntu.com>  Wed, 11 Feb 2026 11:23:56 +0100
+
 libcamera (0.7.0-1) experimental; urgency=medium
 
   [ Dylan Aïssi ]
